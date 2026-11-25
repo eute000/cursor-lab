@@ -13,6 +13,8 @@
 
 <img src="preview.png" width="880" alt="CursorLab 卡通小黑猫预览">
 
+**🎉 已被 [Cursors-4U](https://www.cursors-4u.com/cursor/cartoon-cat-cute-black-cat-animated-cursor-set) 收录**（Featured on Cursors-4U）
+
 </div>
 
 ## 造型
@@ -198,6 +200,7 @@ python -m cursorlab.build
 |---|---|
 | v0.1.0 | 像素风小黑猫（已归档，仍可在 Releases 下载） |
 | **v2.0.0** | 卡通风重做：大头 + 超大白眼 + 分层米白描边 + 空心三角指针 |
+| **v2.1.1** | [被 Cursors-4U 收录](https://www.cursors-4u.com/cursor/cartoon-cat-cute-black-cat-animated-cursor-set)；仅补 README，无功能改动 |
 
 ## License
 
