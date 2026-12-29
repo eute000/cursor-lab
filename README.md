@@ -4,7 +4,7 @@
 
 **一只大头黑猫 + 两只超大白眼睛的 Windows 指针包**，外加一套「任意图片 → 指针包」的流水线
 
-从造型绘制、`.cur`/`.ani` 二进制编码，到用户级安装脚本，全部自己写，不依赖第三方指针工具。
+我负责造型、状态设计和发布，AI 协助实现绘制、打包和安装脚本。
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078d4?logo=windows&logoColor=white)
@@ -129,7 +129,7 @@ powershell -ExecutionPolicy Bypass -File install.ps1 -Dir out\my-cat -Name "My C
 
 `.ico` 从 Vista 起支持 PNG 压缩帧，`.cur` 不支持。而 Pillow 的 ICO 写入器在尺寸 ≥ 64 时会自动改用 PNG —— 直接把文件头改成 2 当 `.cur` 用，Windows 会加载失败。
 
-所以自己实现了 `dib32()`：BITMAPINFOHEADER（高度写 `2*h`，上半 XOR 颜色、下半 AND 透明掩码）+ 自下而上的 BGRA。
+项目用 `dib32()`：BITMAPINFOHEADER（高度写 `2*h`，上半 XOR 颜色、下半 AND 透明掩码）+ 自下而上的 BGRA。
 </details>
 
 <details>
